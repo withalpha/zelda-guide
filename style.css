@@ -4,3 +4,5 @@ html[lang="en"] .totk-cjk-l,html[lang="en"] .totk-cjk-r{white-space:normal;text-
 /* AdSense 2026-11-25 (c): sitemap-page 站内链接最小点按区 48px */
 .sitemap-link{min-height:48px}
 .lang-switch select{min-height:48px}
+
+@media (max-width:1400px){.navbar-nav{display:none;position:absolute;top:60px;left:0;right:0;background:rgba(7,7,15,0.98);border-bottom:1px solid var(--border-gold);flex-direction:column;padding:14px}.navbar-nav.open{display:flex}.hamburger{display:flex}.nav-dropdown-menu{position:static!important;border:none;border-left:2px solid var(--border-gold);border-radius:0;margin-left:12px;padding:4px 0;background:rgba(201,162,39,0.04);box-shadow:none}.nav-dropdown-menu a{padding:7px 14px;font-size:0.8rem}.navbar-nav{max-height:calc(100vh - 60px);overflow-y:auto;z-index:1000;-webkit-overflow-scrolling:touch}}

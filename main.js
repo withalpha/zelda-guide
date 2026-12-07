@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // ── 下拉菜单初始化 ──────────────────────────
 function initDropdowns() {
-  const isMobile = () => window.innerWidth <= 768;
+  const isMobile = () => window.innerWidth <= 1400;
 
   document.querySelectorAll('.nav-dropdown').forEach(dropdown => {
     const trigger = dropdown.querySelector(':scope > a');
@@ -74,7 +74,7 @@ function initDropdowns() {
     // 注：两次点击跳转在真机上实测不生效，故桌面端改走悬停+直跳，不再依赖二次点击
     let closeTimer = null;
     dropdown.addEventListener('mouseenter', () => {
-      if (window.innerWidth <= 768) return;
+      if (window.innerWidth <= 1400) return;
       if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
       document.querySelectorAll('.nav-dropdown.open').forEach(d => {
         if (d !== dropdown) d.classList.remove('open');
@@ -83,7 +83,7 @@ function initDropdowns() {
       dropdown.classList.add('open');
     });
     dropdown.addEventListener('mouseleave', () => {
-      if (window.innerWidth <= 768) return;
+      if (window.innerWidth <= 1400) return;
       closeTimer = setTimeout(() => dropdown.classList.remove('open'), 150);
     });
 
