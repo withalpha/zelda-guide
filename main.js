@@ -1037,6 +1037,61 @@ function scrollToTop() {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderRelated);
   else renderRelated();
 })();
+
+/* ============================================================
+   全站导航统一为首页导航（2026-12-12 用户定，高于旧导航）：
+   内页旧导航由本脚本替换为与首页一模一样的导航（标记/样式/下拉/抽屉/简繁按钮），
+   以后新文章只要引用 style.css + main.js 就自动一致，不用逐页写导航。
+   ============================================================ */
+(function () {
+  'use strict';
+  var old = document.querySelector('nav.navbar');
+  if (!old || document.querySelector('.hp-nav')) return;
+  var wrap = document.createElement('div');
+  wrap.innerHTML = "<header class=\"hp-nav\">\n    <div class=\"navbar-inner\">\n      <!-- Brand -->\n      <a href=\"/\" class=\"nav-brand\">\n        <svg width=\"30\" height=\"30\" viewBox=\"0 0 36 36\" fill=\"none\" aria-hidden=\"true\">\n          <polygon points=\"18,3 33,18 18,33 3,18\" stroke=\"#D4B56A\" stroke-width=\"1.2\" opacity=\"0.58\" />\n          <polygon points=\"18,8 26,22 10,22\" stroke=\"#ECD498\" stroke-width=\"1.4\" fill=\"rgba(212,181,106,0.08)\" />\n          <polygon points=\"18,15 21.5,21 14.5,21\" fill=\"#32C38C\" opacity=\"0.88\" />\n          <circle cx=\"18\" cy=\"18\" r=\"1.5\" fill=\"#0B0D0F\" />\n        </svg>\n        <div class=\"nav-brand-text\">\n          王国之泪 <span>攻略</span>\n        </div>\n      </a>\n\n      <!-- Center: 6 Clean Top-Level Items -->\n      <nav aria-label=\"主导航\">\n        <ul class=\"nav-menu\">\n          <li class=\"nav-item\">\n            <a href=\"/\" class=\"nav-link\">首页</a>\n          </li>\n\n          <li class=\"nav-item\">\n            <a href=\"main-quest\" class=\"nav-link\">\n              任务攻略\n              <svg class=\"nav-chevron\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M4 6l4 4 4-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>\n            </a>\n            <div class=\"nav-dropdown zonai-frame\">\n              <span class=\"zonai-corner tl\"></span><span class=\"zonai-corner tr\"></span>\n              <span class=\"zonai-corner bl\"></span><span class=\"zonai-corner br\"></span>\n              <a href=\"main-quest\" class=\"dropdown-link\">主线任务 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"side-quest\" class=\"dropdown-link\">情节挑战 <span class=\"dropdown-dot\"></span></a>\n            </div>\n          </li>\n\n          <li class=\"nav-item\">\n            <a href=\"shrines\" class=\"nav-link\">\n              神庙与地底\n              <svg class=\"nav-chevron\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M4 6l4 4 4-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>\n            </a>\n            <div class=\"nav-dropdown zonai-frame\">\n              <span class=\"zonai-corner tl\"></span><span class=\"zonai-corner tr\"></span>\n              <span class=\"zonai-corner bl\"></span><span class=\"zonai-corner br\"></span>\n              <a href=\"shrines\" class=\"dropdown-link\">神庙挑战 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"shrine-unlock\" class=\"dropdown-link\">神庙开启 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"roots\" class=\"dropdown-link\">破魔树根 <span class=\"dropdown-dot\"></span></a>\n            </div>\n          </li>\n\n          <li class=\"nav-item\">\n            <a href=\"weapons\" class=\"nav-link\">\n              图鉴百科\n              <svg class=\"nav-chevron\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M4 6l4 4 4-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>\n            </a>\n            <div class=\"nav-dropdown mega zonai-frame\">\n              <span class=\"zonai-corner tl\"></span><span class=\"zonai-corner tr\"></span>\n              <span class=\"zonai-corner bl\"></span><span class=\"zonai-corner br\"></span>\n              <a href=\"weapons\" class=\"dropdown-link\">武器图鉴 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"cooking\" class=\"dropdown-link\">料理合成 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"clothes\" class=\"dropdown-link\">套装获取 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"boss\" class=\"dropdown-link\">Boss图鉴 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"mauyu-lost\" class=\"dropdown-link\">魔犹伊的遗失物 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"sage-will\" class=\"dropdown-link\">贤者的遗志 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"old-maps\" class=\"dropdown-link\">残旧的地图 <span class=\"dropdown-dot\"></span></a>\n            </div>\n          </li>\n\n          <li class=\"nav-item\">\n            <a href=\"harry-tips\" class=\"nav-link\">哈里的终极秘籍</a>\n          </li>\n\n          <li class=\"nav-item\">\n            <a href=\"about\" class=\"nav-link\">\n              关于我们\n              <svg class=\"nav-chevron\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M4 6l4 4 4-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>\n            </a>\n            <div class=\"nav-dropdown zonai-frame\">\n              <span class=\"zonai-corner tl\"></span><span class=\"zonai-corner tr\"></span>\n              <span class=\"zonai-corner bl\"></span><span class=\"zonai-corner br\"></span>\n              <a href=\"about\" class=\"dropdown-link\">关于我们 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"contact\" class=\"dropdown-link\">联系我们 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"faq\" class=\"dropdown-link\">常见问题 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"sitemap-page\" class=\"dropdown-link\">网站地图 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"privacy\" class=\"dropdown-link\">隐私政策 <span class=\"dropdown-dot\"></span></a>\n              <a href=\"terms\" class=\"dropdown-link\">服务条款 <span class=\"dropdown-dot\"></span></a>\n            </div>\n          </li>\n        </ul>\n      </nav>\n\n      <!-- Right Controls -->\n      <div class=\"nav-actions\">\n        <button class=\"nav-search-btn\" id=\"navSearchTrigger\" aria-label=\"站内搜索\" title=\"站内搜索\">\n          <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\">\n            <circle cx=\"11\" cy=\"11\" r=\"7\"></circle>\n            <path d=\"M20 20l-4.2-4.2\" stroke-linecap=\"round\"></path>\n          </svg>\n        </button>\n\n        <div class=\"lang-switch\" role=\"group\" aria-label=\"语言切换\">\n          <button class=\"lang-btn active\" data-lang=\"zh-CN\">简体中文</button>\n          <button class=\"lang-btn\" data-lang=\"zh-TW\">繁體中文</button>\n        </div>\n\n        <button class=\"hamburger\" id=\"hpHamburger\" aria-label=\"打开菜单\">\n          <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\">\n            <path d=\"M4 7h16M4 12h16M4 17h16\" stroke-linecap=\"round\" />\n          </svg>\n        </button>\n      </div>\n    </div>\n  </header>\n<div class=\"hp-drawer\" id=\"hpDrawer\">\n    <div class=\"mobile-group\">\n      <div class=\"mobile-group-title\">任务与神庙</div>\n      <div class=\"mobile-links\">\n        <a href=\"main-quest\">主线任务</a>\n        <a href=\"side-quest\">情节挑战</a>\n        <a href=\"shrines\">神庙挑战</a>\n        <a href=\"shrine-unlock\">神庙开启</a>\n        <a href=\"roots\">破魔树根</a>\n      </div>\n    </div>\n    <div class=\"mobile-group\">\n      <div class=\"mobile-group-title\">图鉴百科</div>\n      <div class=\"mobile-links\">\n        <a href=\"weapons\">武器图鉴</a>\n        <a href=\"cooking\">料理合成</a>\n        <a href=\"clothes\">套装获取</a>\n        <a href=\"boss\">Boss图鉴</a>\n        <a href=\"mauyu-lost\">魔犹伊的遗失物</a>\n        <a href=\"sage-will\">贤者的遗志</a>\n        <a href=\"old-maps\">残旧的地图</a>\n      </div>\n    </div>\n    <div class=\"mobile-group\">\n      <div class=\"mobile-group-title\">秘籍与关于</div>\n      <div class=\"mobile-links\">\n        <a href=\"harry-tips\">哈里的终极秘籍</a>\n        <a href=\"about\">关于我们</a>\n        <a href=\"contact\">联系我们</a>\n        <a href=\"faq\">常见问题</a>\n        <a href=\"sitemap-page\">网站地图</a>\n      </div>\n    </div>\n  </div>";
+  var header = wrap.querySelector('.hp-nav');
+  var drawer = wrap.querySelector('.hp-drawer');
+  old.parentNode.replaceChild(header, old);
+  header.parentNode.insertBefore(drawer, header.nextSibling);
+  /* 与首页相同的谷歌字体（品牌衬线字），异步加载、失败回落系统字体 */
+  if (!document.querySelector('link[href*="fonts.googleapis.com"]')) {
+    var fl = document.createElement('link');
+    fl.rel = 'stylesheet';
+    fl.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;900&display=swap';
+    document.head.appendChild(fl);
+  }
+  /* 当前栏目高亮 */
+  var slug = location.pathname.replace(/^\//, '').replace(/\.html$/, '');
+  var section = 'harry-tips';
+  if (slug === '' || slug === 'index') section = '';
+  else if (['main-quest', 'side-quest'].indexOf(slug) >= 0) section = 'main-quest';
+  else if (['shrines', 'shrine-unlock', 'roots'].indexOf(slug) >= 0) section = 'shrines';
+  else if (['weapons', 'cooking', 'clothes', 'boss', 'mauyu-lost', 'sage-will', 'old-maps'].indexOf(slug) >= 0 || slug.indexOf('boss-') === 0) section = 'weapons';
+  else if (['about', 'contact', 'faq', 'sitemap-page', 'privacy', 'terms'].indexOf(slug) >= 0) section = 'about';
+  header.querySelectorAll('.nav-link').forEach(function (a) {
+    var h = (a.getAttribute('href') || '').replace(/^\//, '');
+    if (h === section) a.classList.add('active');
+  });
+  header.querySelectorAll('.dropdown-link').forEach(function (a) {
+    if ((a.getAttribute('href') || '') === slug) a.classList.add('active');
+  });
+  /* 搜索按钮：内页没有大图搜索框，跳回首页搜索 */
+  var sb = header.querySelector('#navSearchTrigger');
+  if (sb) sb.addEventListener('click', function () { location.href = '/#site-search'; });
+  /* 汉堡抽屉 */
+  var hb = header.querySelector('#hpHamburger');
+  if (hb && drawer) {
+    hb.addEventListener('click', function () { drawer.classList.toggle('open'); });
+    drawer.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { drawer.classList.remove('open'); });
+    });
+  }
+  /* 滚动状态（与首页一致） */
+  window.addEventListener('scroll', function () {
+    header.classList.toggle('scrolled', window.scrollY > 24);
+  }, { passive: true });
+})();
+
 /* ============================================================
    语言切换 i18n：简体中文 / 繁體中文，全站生效
    - 简体：原文；繁体：OpenCC s2twp（台湾惯用）词表转换；
@@ -1359,10 +1414,21 @@ function applyMapToText(map, subKeys) {
 /* ---------- 切换器 UI ---------- */
 var switchEl = null, busy = false;
 function setActive() {
+  document.querySelectorAll('.hp-nav .lang-btn').forEach(function (b) {
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
   if (!switchEl) return;
   switchEl.value = lang;
 }
 function injectSwitcher() {
+  var hpBtns = document.querySelectorAll('.hp-nav .lang-btn');
+  if (hpBtns.length) {
+    hpBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () { setLang(btn.dataset.lang); });
+    });
+    setActive();
+    return;
+  }
   var host = document.querySelector('.navbar-inner') || document.querySelector('.navbar');
   if (!host || document.querySelector('.lang-switch')) return;
   
