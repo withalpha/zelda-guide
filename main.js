@@ -1365,11 +1365,7 @@ function setActive() {
 function injectSwitcher() {
   var host = document.querySelector('.navbar-inner') || document.querySelector('.navbar');
   if (!host || document.querySelector('.lang-switch')) return;
-  var st = document.createElement('style');
-  st.textContent = '.lang-switch{display:flex;margin-left:auto;align-items:center}' +
-    '.lang-switch select{background:#10131a;border:1px solid rgba(201,162,39,.6);color:#e8dcc0;border-radius:20px;padding:5px 8px;font-size:12px;cursor:pointer;line-height:1.4;max-width:118px}' +
-    '.lang-switch select:disabled{opacity:.5;cursor:wait}';
-  document.head.appendChild(st);
+  
   var div = document.createElement('div');
   div.className = 'lang-switch';
   var sel = document.createElement('select');

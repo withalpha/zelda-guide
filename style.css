@@ -3,6 +3,6 @@
 html[lang="en"] .totk-cjk-l,html[lang="en"] .totk-cjk-r{white-space:normal;text-align:center;font-size:clamp(1.9rem,5vw,3.4rem);line-height:1.2;flex-shrink:1;min-width:0}
 /* AdSense 2026-11-25 (c): sitemap-page 站内链接最小点按区 48px */
 .sitemap-link{min-height:48px}
-.lang-switch select{min-height:48px}
+.lang-switch{display:flex;margin-left:auto;align-items:center;flex-shrink:0}.lang-switch select{width:108px;height:44px;padding:0 28px 0 14px;font-size:13px;line-height:44px;color:#e8dcc0;background:#10131a url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23c9a227' stroke-width='1.6'/></svg>") no-repeat right 11px center/10px 6px;border:1px solid rgba(201,162,39,.6);border-radius:22px;cursor:pointer;box-sizing:border-box;-webkit-appearance:none;appearance:none}.lang-switch select:disabled{opacity:.5;cursor:wait}html{scrollbar-gutter:stable}
 
 @media (max-width:1400px){.navbar-nav{display:none;position:absolute;top:60px;left:0;right:0;background:rgba(7,7,15,0.98);border-bottom:1px solid var(--border-gold);flex-direction:column;padding:14px}.navbar-nav.open{display:flex}.hamburger{display:flex}.nav-dropdown-menu{position:static!important;border:none;border-left:2px solid var(--border-gold);border-radius:0;margin-left:12px;padding:4px 0;background:rgba(201,162,39,0.04);box-shadow:none}.nav-dropdown-menu a{padding:7px 14px;font-size:0.8rem}.navbar-nav{max-height:calc(100vh - 60px);overflow-y:auto;z-index:1000;-webkit-overflow-scrolling:touch}}
