@@ -5,7 +5,7 @@
   <!-- 首页 - 最高优先级 -->
   <url>
     <loc>https://uppersteps.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -80,7 +80,7 @@
   
   <url>
     <loc>https://uppersteps.com/boss</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -88,7 +88,7 @@
   <!-- 专项攻略页面 -->
   <url>
     <loc>https://uppersteps.com/harry-tips</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/cooking-mechanics</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -313,7 +313,7 @@
   
   <url>
     <loc>https://uppersteps.com/sitemap-page</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -321,7 +321,7 @@
   <!-- 其他页面 -->
   <url>
     <loc>https://uppersteps.com/about</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1245,7 +1245,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/lomei-labyrinth-guide</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1269,7 +1269,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/eventide-island-guide</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1425,7 +1425,19 @@
   </url>
   <url>
     <loc>https://uppersteps.com/schema-stones-guide</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppersteps.com/shrine-crystal-guide</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppersteps.com/divine-beast-helms-guide</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
