@@ -51,7 +51,7 @@
     "url": "https://uppersteps.com/mauyu-lost",
     "inLanguage": "zh-CN",
     "datePublished": "2025-06-01",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-22",
     "author": { "@type": "Person", "name": "zelda-guide" },
     "publisher": { "@type": "Organization", "name": "王国之泪全攻略", "url": "https://uppersteps.com/" },
     "breadcrumb": {
@@ -348,7 +348,7 @@
   <!-- 进度追踪 -->
   <div class="progress-section">
     <div class="progress-info">
-      <p class="progress-label">魔犹伊遗失物收集进度</p>
+      <p class="progress-label" style="text-align:center;">魔犹伊遗失物收集进度</p>
       <div class="progress-bar"><div class="progress-fill" id="caveProgressFill" style="width:0%"></div></div>
     </div>
     <div class="progress-stats">
@@ -908,6 +908,11 @@ function buildCaveData() {
 
 function initCaveMap() {
   buildCaveData();
+  if (typeof L === 'undefined') {
+    document.getElementById('cave-map').innerHTML =
+      '<div style="color:#c9a227;padding:80px;text-align:center;font-size:14px">⚠️ 地图库加载失败，请检查网络连接后刷新页面</div>';
+    return;
+  }
 
   // ── 与 shrine-unlock.html 完全相同的初始化 ──
   caveMap = L.map('cave-map', {
