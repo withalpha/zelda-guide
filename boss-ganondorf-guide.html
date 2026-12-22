@@ -379,7 +379,25 @@ html,body{overflow-x:clip}
 img{max-width:100%}
 
 .boss-single-cover{text-align:center;margin:0 0 20px}.boss-single-cover img{width:100%;max-width:860px;height:auto;border-radius:12px}.boss-single-cover figcaption{font-size:.8rem;color:rgba(255,255,255,.5);margin-top:8px}.boss-card .boss-step,.boss-card .step-text{opacity:1!important;transform:none!important}</style>
-</head>
+<style>
+.bnav2{margin:40px 0 8px}
+.bnav2-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bnav2-card{display:flex;gap:14px;align-items:center;background:#111128;border:1px solid rgba(201,162,39,.35);border-radius:14px;padding:12px;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .25s;min-width:0}
+.bnav2-card:hover{border-color:#c9a227;box-shadow:0 8px 28px rgba(201,162,39,.18);transform:translateY(-2px)}
+.bnav2-thumb{flex:0 0 104px;width:104px;height:72px;border-radius:10px;overflow:hidden;background:#05050e}
+.bnav2-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.bnav2-body{min-width:0;flex:1}
+.bnav2-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;color:#4ade80;margin-bottom:5px}
+.bnav2-next .bnav2-label{color:#f0d060;text-align:right}
+.bnav2-next{text-align:right;flex-direction:row-reverse}
+.bnav2-title{color:#f5f0dc;font-size:.92rem;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bnav2-arrow{flex:0 0 auto;color:#c9a227;font-size:1.15rem;font-weight:700}
+.bnav2-dis{opacity:.45;pointer-events:none}
+.bnav2-dis .bnav2-thumb{display:flex;align-items:center;justify-content:center;color:#8a8aa3;font-size:1.4rem}
+.bnav2-back{display:block;text-align:center;margin:16px auto 0;width:fit-content;padding:9px 26px;border:1px solid rgba(74,222,128,.45);border-radius:999px;color:#4ade80;text-decoration:none;font-size:.85rem;font-weight:700;transition:background .25s,color .25s}
+.bnav2-back:hover{background:rgba(74,222,128,.12)}
+@media(max-width:640px){.bnav2-grid{grid-template-columns:1fr}.bnav2-thumb{flex-basis:92px;width:92px;height:66px}.bnav2-title{font-size:.88rem}}
+</style></head>
 <body>
 <nav class="navbar">
   <div class="navbar-inner">
@@ -415,7 +433,6 @@ img{max-width:100%}
 </div>
 <div class="page-body">
   <nav class="breadcrumb"><a href="/">首页</a><span class="sep">›</span><a href="boss">Boss图鉴</a><span class="sep">›</span><span class="cur">魔王加侬多夫</span></nav>
-  <div class="article-meta"><span>🧙 作者：哈里</span><span>⚔️ Boss 攻略</span></div>
   <figure class="boss-single-cover"><img src="images/bosses/魔王加侬多夫.png" alt="魔王加侬多夫 Demon King Ganondorf（游戏实机截图）" loading="eager"><figcaption>魔王加侬多夫（游戏实机截图）</figcaption></figure>
   <div class="boss-card" style="margin:0"><div class="boss-content">
           <div class="boss-header">
@@ -536,7 +553,7 @@ img{max-width:100%}
           </div>
           <div class="boss-warning"><strong>终极提示：</strong>满心心、大量向阳草料理、白银莱尼尔角武器、防具 3～4 星——做好这四件事，魔王加侬多夫就没有你打不过的理由。</div>
         </div></div>
-  <div class="bnav"><div class="bnav-series"><a href="boss-phantom-ganon-guide">← 上一个 Boss</a><a href="boss-lynel-guide">下一个 Boss →</a><a href="boss">返回 Boss图鉴</a></div></div>
+  <nav class="bnav2" aria-label="Boss 攻略导航"><div class="bnav2-grid"><a class="bnav2-card bnav2-prev" href="boss-phantom-ganon-guide"><div class="bnav2-thumb"><img src="images/bosses/幻影加侬.png" alt="幻影加侬" loading="lazy"></div><div class="bnav2-body"><div class="bnav2-label">← 上一个 Boss</div><div class="bnav2-title">幻影加侬别被围殴：城堡群战炸弹花开路，单挑靠完美闪避</div></div><span class="bnav2-arrow"></span></a><a class="bnav2-card bnav2-next" href="boss-lynel-guide"><div class="bnav2-thumb"><img src="images/bosses/莱尼尔.png" alt="莱尼尔" loading="lazy"></div><div class="bnav2-body"><div class="bnav2-label">下一个 Boss →</div><div class="bnav2-title">莱尼尔别硬拼：射脸让它跪下，骑上背输出不费武器</div></div><span class="bnav2-arrow"></span></a></div><a class="bnav2-back" href="boss">返回 Boss 图鉴</a></nav>
 </div>
 <footer class="footer">
   <div class="footer-inner">
