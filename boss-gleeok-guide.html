@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <!-- 资源预连接优化 -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020814">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="王国之泪古栗欧克完整打法：弱点👁 三颗龙头（多发弓+眼球箭同时爆）、⚔️ 三头倒地后近战大风车、🔥 属性克制（火克冰头 / 冰克火头），推荐套装、武器、战前料理、阶段打法与掉落奖励一次看清。">
+  <meta name="keywords" content="王国之泪,古栗欧克,古栗欧克怎么打,Boss攻略">
+  <meta property="og:site_name" content="王国之泪全攻略">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="古栗欧克怎么打：弱点、逃课道具与掉落全攻略">
+  <meta property="og:description" content="王国之泪古栗欧克完整打法：弱点👁 三颗龙头（多发弓+眼球箭同时爆）、⚔️ 三头倒地后近战大风车、🔥 属性克制（火克冰头 / 冰克火头），推荐套装、武器、战前料理、阶段打法与掉落奖励一次看清。">
+  <meta property="og:image" content="https://uppersteps.com/images/desktop/ui.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://uppersteps.com/boss-gleeok-guide">
+  <link rel="canonical" href="https://uppersteps.com/boss-gleeok-guide">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="古栗欧克怎么打：弱点、逃课道具与掉落全攻略">
+  <meta name="twitter:description" content="王国之泪古栗欧克完整打法：弱点👁 三颗龙头（多发弓+眼球箭同时爆）、⚔️ 三头倒地后近战大风车、🔥 属性克制（火克冰头 / 冰克火头），推荐套装、武器、战前料理、阶段打法与掉落奖励一次看清。">
+  <meta name="google-site-verification" content="fODg6Pzs-XG-Lwe8510pkLAOSTUjkV1iyWn4U0Dgj-s">
+  <meta name="msvalidate.01" content="52B659FD637CE3F4640DB7323AAB6C27">
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-53T0MJB9XW');
+  </script>
+  <script>window.addEventListener('load',function(){function l(s){var e=document.createElement('script');e.async=true;e.src=s;document.head.appendChild(e);}l('https://www.googletagmanager.com/gtag/js?id=G-53T0MJB9XW');l('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1659892986478027');});</script>
+  <title>古栗欧克怎么打：弱点、逃课道具与掉落全攻略 · 王国之泪全攻略</title>
+  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="icon" type="image/png" href="/images/characters/图标.png">
+  <link rel="apple-touch-icon" href="/images/characters/图标.png">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "古栗欧克怎么打：弱点、逃课道具与掉落全攻略",
+  "description": "王国之泪古栗欧克完整打法：弱点👁 三颗龙头（多发弓+眼球箭同时爆）、⚔️ 三头倒地后近战大风车、🔥 属性克制（火克冰头 / 冰克火头），推荐套装、武器、战前料理、阶段打法与掉落奖励一次看清。",
+  "url": "https://uppersteps.com/boss-gleeok-guide",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "author": {
+    "@type": "Person",
+    "name": "哈里"
+  }
+}
+</script>
+  
+  
+
+<style>
+    /* ══════════════════════════════════════
+       Boss图鉴页面专属样式
+    ══════════════════════════════════════ */
+
+
+    /* ── 分类标签页 ── */
+    .boss-tabs {
+      display: flex; gap: 8px; flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .boss-tab {
+      padding: 7px 18px; border-radius: 20px; cursor: pointer;
+      border: 1px solid var(--border-gold);
+      background: transparent; color: var(--text-secondary);
+      font-size: 0.8rem; font-family: inherit;
+      transition: var(--transition); white-space: nowrap;
+    }
+    .boss-tab:hover  { color: var(--gold); border-color: var(--gold); }
+    .boss-tab.active {
+      background: rgba(201,162,39,0.14);
+      border-color: var(--gold); color: var(--gold);
+      box-shadow: 0 0 12px rgba(201,162,39,0.15);
+    }
+
+    /* ── Boss卡片布局 ── */
+    .boss-list { display: flex; flex-direction: column; gap: 32px; }
+
+    .boss-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: var(--transition);
+      position: relative;
+    }
+    .boss-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .boss-card:hover { box-shadow: 0 12px 48px rgba(201,162,39,0.14); }
+    .boss-card:hover::before { opacity: 1; }
+
+    /* 难度颜色条 */
+    .boss-card[data-diff="normal"]::before  { background: linear-gradient(90deg, #22c55e, #4ade80); }
+    .boss-card[data-diff="hard"]::before    { background: linear-gradient(90deg, #f59e0b, #fde68a); }
+    .boss-card[data-diff="extreme"]::before { background: linear-gradient(90deg, #ef4444, #f87171); }
+    .boss-card[data-diff="final"]::before   { background: linear-gradient(90deg, #7c3aed, #c084fc, #f59e0b); }
+
+    /* ── 主体两栏布局 ── */
+    .boss-inner {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 0;
+    }
+
+    /* ── 左侧图片区 ── */
+    .boss-gallery {
+      position: relative;
+      background: #05050e;
+      border-right: 1px solid var(--border-gold);
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+    }
+    .boss-img-main {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .boss-img-main img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.5s ease;
+      min-height: 240px;
+    }
+    .boss-card:hover .boss-img-main img { transform: scale(1.04); }
+
+    /* 图片渐变遮罩 */
+    .boss-img-main::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        180deg,
+        transparent 40%,
+        rgba(5,5,14,0.6) 80%,
+        rgba(5,5,14,0.9) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* 难度徽章 */
+    .boss-diff-badge {
+      position: absolute; top: 12px; left: 12px; z-index: 2;
+      padding: 4px 12px; border-radius: 20px;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em;
+      backdrop-filter: blur(6px);
+      border: 1px solid;
+    }
+    .diff-normal  { background: rgba(34,197,94,0.15);  color: #4ade80; border-color: rgba(74,222,128,0.4); }
+    .diff-hard    { background: rgba(245,158,11,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.4); }
+    .diff-extreme { background: rgba(239,68,68,0.15);  color: #f87171; border-color: rgba(248,113,113,0.4); }
+    .diff-final   { background: rgba(124,58,237,0.15); color: #c084fc; border-color: rgba(192,132,252,0.4); }
+
+    /* 缩略图条 */
+    .boss-thumbs {
+      display: flex; gap: 4px; padding: 8px;
+      background: rgba(0,0,0,0.5);
+      border-top: 1px solid var(--border-gold);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .boss-thumbs::-webkit-scrollbar { display: none; }
+    .boss-thumb {
+      width: 52px; height: 40px; flex-shrink: 0;
+      border-radius: 4px; overflow: hidden;
+      border: 2px solid transparent;
+      cursor: pointer; transition: border-color 0.2s;
+    }
+    .boss-thumb.active { border-color: var(--gold); }
+    .boss-thumb img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+    }
+
+    /* ── 右侧内容区 ── */
+    .boss-content {
+      padding: 24px 28px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+
+    /* Boss 标题区 */
+    .boss-en-name {
+      font-size: 0.68rem; color: var(--text-muted);
+      letter-spacing: 0.2em; text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .boss-cn-name {
+      font-family: 'Noto Serif SC', serif;
+      font-size: 1.7rem; font-weight: 900;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .boss-tags {
+      display: flex; gap: 6px; flex-wrap: wrap;
+    }
+
+    /* 属性数值条 */
+    .boss-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .bstat {
+      background: rgba(0,0,0,0.3);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .bstat-val {
+      font-size: 1.15rem; font-weight: 800;
+      color: var(--gold); display: block;
+      font-family: 'Noto Serif SC', serif;
+    }
+    .bstat-lbl {
+      font-size: 0.62rem; color: var(--text-muted);
+      margin-top: 2px; display: block;
+    }
+
+    /* 分区标题 */
+    .boss-section-title {
+      font-size: 0.7rem; font-weight: 700;
+      color: var(--gold); letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: flex; align-items: center; gap: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(201,162,39,0.2);
+      margin-bottom: 8px;
+    }
+
+    /* 弱点格子 */
+    .weakness-row {
+      display: flex; gap: 8px; flex-wrap: wrap;
+    }
+    .weakness-tag {
+      padding: 5px 12px; border-radius: 6px;
+      font-size: 0.75rem; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 5px;
+      border: 1px solid;
+    }
+    .wk-fire   { color: #fb923c; border-color: rgba(251,146,60,0.4);  background: rgba(251,146,60,0.08); }
+    .wk-ice    { color: #7dd3fc; border-color: rgba(125,211,252,0.4); background: rgba(125,211,252,0.08); }
+    .wk-elec   { color: #fde047; border-color: rgba(253,224,71,0.4);  background: rgba(253,224,71,0.08); }
+    .wk-water  { color: #38bdf8; border-color: rgba(56,189,248,0.4);  background: rgba(56,189,248,0.08); }
+    .wk-light  { color: #fef08a; border-color: rgba(254,240,138,0.4); background: rgba(254,240,138,0.06); }
+    .wk-bomb   { color: #f87171; border-color: rgba(248,113,113,0.4); background: rgba(248,113,113,0.08); }
+    .wk-arrow  { color: #a5b4fc; border-color: rgba(165,180,252,0.4); background: rgba(165,180,252,0.08); }
+    .wk-master { color: #f0d060; border-color: rgba(240,208,96,0.4);  background: rgba(240,208,96,0.08); }
+    .wk-sage   { color: #4ade80; border-color: rgba(74,222,128,0.4);  background: rgba(74,222,128,0.08); }
+    .wk-melee  { color: #e8e4d4; border-color: rgba(232,228,212,0.3); background: rgba(232,228,212,0.05); }
+
+    /* 攻略步骤 */
+    .boss-steps {
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .boss-step {
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .step-num {
+      min-width: 26px; height: 26px; flex-shrink: 0;
+      background: rgba(201,162,39,0.12);
+      border: 1px solid var(--border-gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.7rem; font-weight: 800; color: var(--gold);
+      margin-top: 1px;
+    }
+    .step-text {
+      font-size: 0.82rem; color: var(--text-secondary);
+      line-height: 1.75;
+    }
+    .step-text strong { color: var(--text-primary); }
+    .step-text em { color: var(--gold); font-style: normal; }
+
+    /* 推荐装备 */
+    .gear-grid {
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .gear-tag {
+      padding: 4px 11px; border-radius: 6px;
+      font-size: 0.73rem;
+      background: rgba(74,222,128,0.07);
+      border: 1px solid rgba(74,222,128,0.25);
+      color: var(--green);
+    }
+
+    /* 警告提示 */
+    .boss-warning {
+      background: rgba(248,113,113,0.06);
+      border: 1px solid rgba(248,113,113,0.25);
+      border-left: 3px solid #f87171;
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+    .boss-warning strong { color: #f87171; }
+
+    /* 小提示 */
+    .boss-tip {
+      background: rgba(74,222,128,0.05);
+      border: 1px solid rgba(74,222,128,0.2);
+      border-left: 3px solid var(--green);
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+    .boss-tip strong { color: var(--green); }
+
+    /* 奖励区 */
+    .boss-reward {
+      display: flex; gap: 8px; flex-wrap: wrap;
+      align-items: center;
+    }
+    .reward-item {
+      padding: 5px 13px; border-radius: 20px;
+      font-size: 0.73rem; font-weight: 600;
+      background: rgba(201,162,39,0.08);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+    }
+
+    /* Boss 序号 */
+    .boss-index {
+      position: absolute; bottom: 12px; right: 12px; z-index: 2;
+      font-size: 3.5rem; font-weight: 900;
+      color: rgba(255,255,255,0.04);
+      font-family: 'Noto Serif SC', serif;
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    /* ── 隐藏 ── */
+    .boss-card.hidden { display: none; }
+
+    /* ── 响应式 ── */
+    @media (max-width: 860px) {
+      .boss-inner { grid-template-columns: 1fr; }
+      .boss-gallery { border-right: none; border-bottom: 1px solid var(--border-gold); }
+      .boss-img-main { min-height: 220px; }
+      .boss-stats { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 700px) {
+      /* 专题卡片在平板以下变双列 */
+      #featured-guides-grid { grid-template-columns: repeat(2,1fr) !important; }
+    }
+    @media (max-width: 500px) {
+      .boss-content { padding: 16px; }
+      .boss-cn-name { font-size: 1.4rem; }
+      .boss-stats { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      /* 专题卡片在手机下变单列 */
+      #featured-guides-grid { grid-template-columns: 1fr !important; }
+    }
+  
+
+/* Boss页适配修复：整宽卡片入场动画左右平移会撑出横向滚动、页面摇摆，改为只淡入上浮 */
+html,body{overflow-x:clip}
+.boss-card.scroll-reveal.from-left,.boss-card.scroll-reveal.from-right{transform:translateY(24px)}
+.boss-card.scroll-reveal.revealed{transform:none}
+img{max-width:100%}
+
+.boss-single-cover{text-align:center;margin:0 0 20px}.boss-single-cover img{width:100%;max-width:860px;height:auto;border-radius:12px}.boss-single-cover figcaption{font-size:.8rem;color:rgba(255,255,255,.5);margin-top:8px}.boss-card .boss-step,.boss-card .step-text{opacity:1!important;transform:none!important}</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a class="navbar-logo" href="/"><div class="logo-icon">⚔️</div>王国之泪 攻略</a>
+    <ul class="navbar-nav" id="mainNav">
+      <li><a href="/">首页</a></li>
+      <li><a href="main-quest">主线任务</a></li>
+      <li><a href="side-quest">情节挑战</a></li>
+      <li><a href="shrines">神庙挑战</a></li>
+      <li><a href="shrine-unlock">神庙开启</a></li>
+      <li><a href="roots">破魔树根</a></li>
+      <li><a href="weapons">武器图鉴</a></li>
+      <li><a href="cooking">料理合成</a></li>
+      <li><a href="clothes">套装获取</a></li>
+      <li><a href="boss" class="active">Boss图鉴</a></li>
+      <li class="nav-dropdown"><a href="mauyu-lost">物品收集</a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="mauyu-lost">魔犹伊的遗失物</a></li>
+          <li><a href="sage-will">贤者的遗志</a></li>
+          <li><a href="old-maps">残旧的地图</a></li>
+        </ul>
+      </li>
+            <li><a href="harry-tips">哈里的终极秘籍</a></li>
+<li class="nav-dropdown"><a href="about">关于我们</a><ul class="nav-dropdown-menu"><li><a href="about">关于我们</a></li><li><a href="contact">联系我们</a></li><li><a href="faq">常见问题</a></li><li><a href="sitemap-page">网站地图</a></li><li><a href="privacy">隐私政策</a></li><li><a href="terms">服务条款</a></li></ul></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="page-hero" style="background: radial-gradient(ellipse at 50% 0%, rgba(239,68,68,0.10) 0%, transparent 55%);">
+  <span class="page-hero-eyebrow">GLEEOK / KING GLEEOK</span>
+  <h1 class="page-hero-title" style="color: #f87171; text-shadow: 0 0 40px rgba(239,68,68,0.4);">古栗欧克怎么打</h1>
+  <p class="page-hero-subtitle">弱点 · 推荐装备 · 阶段打法 · 掉落奖励</p>
+</div>
+<div class="page-body">
+  <nav class="breadcrumb"><a href="/">首页</a><span class="sep">›</span><a href="boss">Boss图鉴</a><span class="sep">›</span><span class="cur">古栗欧克</span></nav>
+  <div class="article-meta"><span>🧙 作者：哈里</span><span>⚔️ Boss 攻略</span></div>
+  <figure class="boss-single-cover"><img src="images/bosses/古栗欧克王.png" alt="古栗欧克王 King Gleeok（游戏实机截图）" loading="eager"><figcaption>古栗欧克（游戏实机截图）</figcaption></figure>
+  <div class="boss-card" style="margin:0"><div class="boss-content">
+          <div class="boss-header">
+            <div class="boss-en-name">GLEEOK / KING GLEEOK</div>
+            <div class="boss-cn-name">古栗欧克</div>
+            <div class="boss-tags">
+              <span class="tag tag-gold">野外强敌</span>
+              <span class="tag tag-red">火 / 冰 / 雷 · 三首王</span>
+            </div>
+          </div>
+          <div class="boss-stats">
+            <div class="bstat"><span class="bstat-val">天空 / 地表</span><span class="bstat-lbl">主要出没</span></div>
+            <div class="bstat"><span class="bstat-val">★★★★★</span><span class="bstat-lbl">危险度</span></div>
+            <div class="bstat"><span class="bstat-val">火 / 冰 / 雷</span><span class="bstat-lbl">攻击属性</span></div>
+          </div>
+
+          <div>
+            <div class="boss-section-title">🛡️ 推荐套装</div>
+            <div class="boss-steps">
+              <div class="boss-step"><span class="step-num">❄️</span><span class="step-text"><strong>打冰雪古栗欧克穿羽绒套装</strong>（耐寒防护）；每件强化到 <strong>2 星</strong>激活套装奖励冻结无效；单件防御 3→5→8→12→20。</span></div>
+              <div class="boss-step"><span class="step-num">🔥</span><span class="step-text"><strong>打火焰古栗欧克穿耐火套装</strong>，2 星套装奖励火焰无效。</span></div>
+              <div class="boss-step"><span class="step-num">⚡</span><span class="step-text"><strong>打雷电古栗欧克穿橡胶套装</strong>（电麻防护），2 星套装奖励雷无效；或单戴<strong>护雷头盔</strong>（雷免疫，不可强化）。</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="boss-section-title">⚔️ 推荐武器</div>
+            <div class="boss-steps">
+              <div class="boss-step"><span class="step-num">🏹</span><span class="step-text"><strong>多发弓：兽神弓 32×3</strong>，一支箭三连射，白鬃莱尼尔掉落；五连发词条版更佳。箭上余料蝙蝠的眼珠或卡库达的眼珠，自动追踪头部。</span></div>
+              <div class="boss-step"><span class="step-num">🦅</span><span class="step-text"><strong>大鹫弓 28×3：</strong>利特村找特巴打造，须先完成风之神殿；材料：飞燕弓×1、木柴×5、钻石×3；损坏后可用同样材料再打造。</span></div>
+              <div class="boss-step"><span class="step-num">🦴</span><span class="step-text"><strong>余料合成：古栗欧克的犄角 +30</strong>（带对应属性伤害）；<strong>古栗欧克的翅膀 +24</strong>，附箭飞得远，适合打高空终极阶段。</span></div>
+              <div class="boss-step"><span class="step-num">🗡</span><span class="step-text"><strong>倒地后近战：</strong>换上高伤双手剑蓄力攻击或长枪突刺输出。</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="boss-section-title">🍳 战前料理</div>
+            <div class="boss-steps">
+              <div class="boss-step"><span class="step-num">🍌</span><span class="step-text"><strong>攻击料理：大剑香蕉×4 + 龙角×1</strong>（任意龙的犄角碎片），煮出攻击力提升 Lv3，持续 30 分钟。没有龙角时用大剑香蕉×5 也能煮出 Lv3，持续时间较短。</span></div>
+              <div class="boss-step"><span class="step-num">🐟</span><span class="step-text"><strong>防御料理：铠甲鲷鱼×4 + 龙角×1</strong>，煮出防御提升 Lv3，持续 30 分钟。</span></div>
+              <div class="boss-step"><span class="step-num">🥕</span><span class="step-text"><strong>回血料理：生命大萝卜×1</strong>，单煮即可回满红心并增加黄心。</span></div>
+              <div class="boss-step"><span class="step-num">🌡️</span><span class="step-text"><strong>按属性备抗性料理：</strong>打火焰备防火药或耐火套装，打冰雪备防寒料理，打雷电备防雷料理。</span></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="boss-section-title">⚙ 战前核心准备</div>
+            <div class="boss-steps">
+              <div class="boss-step"><span class="step-num">🏹</span><span class="step-text"><strong>多发弓（最关键）：</strong>带 2～3 把<em>兽神弓（人马弓）</em>或<em>大鹫弓</em>（3发或5发扩散）。单发弓容错率极低。</span></div>
+              <div class="boss-step"><span class="step-num">👁</span><span class="step-text"><strong>怪物眼睛（自动外挂）：</strong>大量备好<em>蝙蝠的眼珠</em>或<em>卡库达（飞怪）的眼睛</em>，任何属性均可，是无脑通关的灵丹妙药。</span></div>
+              <div class="boss-step"><span class="step-num">🚀</span><span class="step-text"><strong>起飞工具：</strong>几面<em>火箭盾 / 炸弹花盾</em>，或弹簧胶囊备用。</span></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="boss-section-title">🎯 弱点</div>
+            <div class="weakness-row">
+              <span class="weakness-tag wk-arrow">👁 三颗龙头（多发弓+眼球箭同时爆）</span>
+              <span class="weakness-tag wk-melee">⚔️ 三头倒地后近战大风车</span>
+              <span class="weakness-tag wk-fire">🔥 属性克制（火克冰头 / 冰克火头）</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="boss-section-title">📖 击败方法</div>
+            <div class="boss-tip" style="margin-bottom:10px"><strong>核心逻辑：</strong>在短时间内将 3 个头的血条全部射空，三头同时垂下后产生冲击波摔倒，触发瘫痪大硬直，趁机近战疯狂输出。血量：火焰、冰雪、雷电各 8000，王者 12000；王者共 4 只。</div>
+            <div class="boss-steps">
+              <div class="boss-step">
+                <span class="step-num" style="background:rgba(248,113,113,0.12);border-color:rgba(248,113,113,0.35);color:#f87171">🐉</span>
+                <span class="step-text"><strong>极致压制流（从头到尾下不来）</strong></span>
+              </div>
+              <div class="boss-step"><span class="step-num">1</span><span class="step-text"><strong>开局飞天：</strong>战斗触发瞬间按住 ZL 防御并起跳，利用<em>火箭盾或弹簧</em>冲上高空。</span></div>
+              <div class="boss-step"><span class="step-num">2</span><span class="step-text"><strong>无脑自动爆头：</strong>空中掏弓触发林克时间，附魔<em>任意怪物眼睛</em>配合多发弓，<strong>朝龙的大体方向瞎射 2～3 箭</strong>，3 个头在 2 秒内瞬间全部被射爆。</span></div>
+              <div class="boss-step"><span class="step-num">3</span><span class="step-text"><strong>地面大风车：</strong>古栗欧克轰然倒地，立刻收翼俯冲落地，换上最高攻击武器，对着垂地的头<strong>按住 Y 键大风车蓄力回旋斩</strong>疯狂输出。</span></div>
+              <div class="boss-step"><span class="step-num">4</span><span class="step-text"><strong>循环锁死：</strong>它站起瞬间强风吹飞，立刻再次飞天（掏第二面火箭盾或踩弹簧），空中再射眼睛，重复「爆头 → 倒地 → 输出」，一般 <em>3 个回合</em>可无伤带走。</span></div>
+
+              <div class="boss-step">
+                <span class="step-num" style="background:rgba(248,113,113,0.12);border-color:rgba(248,113,113,0.35);color:#f87171">🌩</span>
+                <span class="step-text"><strong>终极阶段应对（血量低后飞入高空）</strong></span>
+              </div>
+              <div class="boss-step"><span class="step-num">🔥</span><span class="step-text"><strong>火焰古栗欧克（乱石流星雨）：</strong>巨大火球砸地产生上升气流，<em>立刻开伞顺气流飞上高空</em>与它平齐，一箭射落。从高处摔落会扣巨额血量甚至直接摔死。</span></div>
+              <div class="boss-step"><span class="step-num">⚡️</span><span class="step-text"><strong>雷电古栗欧克（雷暴闪电阵）：</strong>落雷劈地留下持续上升气流，<em>立刻开伞顺气流飞上去</em>爆头。</span></div>
+              <div class="boss-step"><span class="step-num">❄️</span><span class="step-text"><strong>冰雪古栗欧克（绝对零度冰雹）：</strong>被冰柱砸中冻结秒杀。等冰柱落地后<strong>跳到冰柱顶端使用「倒转乾坤」</strong>，冰柱带你升空，解除后拉弓爆头。</span></div>
+
+              <div class="boss-step">
+                <span class="step-num" style="background:rgba(248,113,113,0.12);border-color:rgba(248,113,113,0.35);color:#f87171">👑</span>
+                <span class="step-text"><strong>王之古栗欧克（地底古栗欧克巢穴，另三只在天空）</strong></span>
+              </div>
+              <div class="boss-step"><span class="step-num">💡</span><span class="step-text">三头分别为<strong>火 / 冰 / 雷</strong>属性，血量极厚。属性克制：<em>冰属性打火头、火属性打冰头</em>有克制效果（冷气果、火焰果），雷头用吉波得之骨等高伤硬打。</span></div>
+              <div class="boss-step"><span class="step-num">🛡</span><span class="step-text">挑战前推荐拿到<em>羽绒套装三件强化到 2 星（套装奖励冻结无效）</em>或<em>护雷头盔（雷免疫）</em>，彻底废掉两个头的威胁。</span></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="boss-section-title">🎁 掉落物品</div>
+            <div class="boss-reward">
+              <span class="reward-item">🪶 古栗欧克的翅膀（余料 +24）</span>
+              <span class="reward-item">🔥 古栗欧克的火焰 / 冰雪 / 雷电犄角（余料 +30）</span>
+              <span class="reward-item">🫀 古栗欧克的肝脏</span>
+            </div>
+          </div>
+          <div class="boss-tip"><strong>提示：</strong>多发弓 + 怪物眼睛是最省力的通关方案，全程无需精准瞄准。古栗欧克的犄角是制作最强元素弓箭与融合武器的核心素材；王者古栗欧克一次掉三种犄角各 1 个，外加肝脏与翅膀。</div>
+        </div></div>
+  <div class="bnav"><div class="bnav-series"><a href="boss-hinox-guide">← 上一个 Boss</a><a href="boss-gloom-spawn-guide">下一个 Boss →</a><a href="boss">返回 Boss图鉴</a></div></div>
+</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-logo">⚔️ 王国之泪 全攻略</p>
+    <p class="footer-tagline">THE LEGEND OF ZELDA: TEARS OF THE KINGDOM</p>
+    <div class="footer-divider"></div>
+    <div class="footer-links">
+      <a href="about">关于我们</a><span class="footer-links-sep">·</span><a href="contact">联系我们</a><span class="footer-links-sep">·</span><a href="privacy">隐私政策</a><span class="footer-links-sep">·</span><a href="terms">服务条款</a>
+    </div>
+    <p class="footer-note">
+      本网站创作的游戏攻略指南为本人创作，游戏的人物著作权归任天堂株式会社所有。<br>
+      《塞尔达传说 王国之泪》版权归任天堂株式会社所有。<br>
+      © 2023 Nintendo. All Rights Reserved.
+    </p>
+  </div>
+</footer>
+<script src="main.js?v=12"></script>
+</body>
+</html>
