@@ -395,6 +395,13 @@
     .bnav-series a, .bnav-series span.bnav-dis { flex: none; width: 100%; }
   }
 </style>
+<style>
+/* Boss页适配修复：整宽卡片入场动画左右平移会撑出横向滚动、页面摇摆，改为只淡入上浮 */
+html,body{overflow-x:clip}
+.boss-card.scroll-reveal.from-left,.boss-card.scroll-reveal.from-right{transform:translateY(24px)}
+.boss-card.scroll-reveal.revealed{transform:none}
+img{max-width:100%}
+</style>
 </head>
 <body>
 
