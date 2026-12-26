@@ -5,7 +5,7 @@
   <!-- 首页 - 最高优先级 -->
   <url>
     <loc>https://uppersteps.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -31,7 +31,7 @@
   
   <url>
     <loc>https://uppersteps.com/weapons</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -88,7 +88,7 @@
   <!-- 专项攻略页面 -->
   <url>
     <loc>https://uppersteps.com/harry-tips</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -422,7 +422,7 @@
   
   <url>
     <loc>https://uppersteps.com/sitemap-page</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -430,7 +430,7 @@
   <!-- 其他页面 -->
   <url>
     <loc>https://uppersteps.com/about</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1432,7 +1432,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/pristine-weapons-guide</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1606,7 +1606,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/gerudo-jewelry-guide</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
