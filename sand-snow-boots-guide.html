@@ -58,6 +58,11 @@
   }
   </script>
   <style>
+    .data-table { width: 100%; border-collapse: collapse; margin: 14px 0 20px; font-size: 0.95rem; line-height: 1.6; border: 1px solid rgba(201,162,39,0.65); }
+    .data-table th { background: rgba(201,162,39,0.22); color: #e8b923; padding: 14px 16px; text-align: left; border: 1px solid rgba(201,162,39,0.65); }
+    .data-table td { padding: 14px 16px; border: 1px solid rgba(201,162,39,0.45); color: rgba(255,255,255,0.92); vertical-align: top; }
+    .data-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+    @media (max-width: 640px) { .data-table { font-size: 0.88rem; } .data-table th, .data-table td { padding: 11px 12px; } }
     .article-header {
       background: linear-gradient(135deg, rgba(147,197,253,0.12), rgba(201,162,39,0.06));
       border: 1px solid rgba(147,197,253,0.3);
@@ -196,30 +201,8 @@
     .toc-box ul li::before { content: none; }
     .toc-box ul li a { color: rgba(255,255,255,0.8); text-decoration: none; }
     .toc-box ul li a:hover { color: #c9a227; }
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 14px 0 20px;
-      font-size: 0.85rem;
-      line-height: 1.6;
-    }
-    .data-table th {
-      background: rgba(201,162,39,0.15);
-      color: #c9a227;
-      padding: 10px 12px;
-      text-align: left;
-      border: 1px solid rgba(201,162,39,0.25);
-    }
-    .data-table td {
-      padding: 10px 12px;
-      border: 1px solid rgba(201,162,39,0.15);
-      color: rgba(255,255,255,0.82);
-      vertical-align: top;
-    }
-    .data-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
     @media (max-width: 640px) {
       .toc-box ul { columns: 1; }
-      .data-table { font-size: 0.8rem; }
     }
   </style>
 <style>
