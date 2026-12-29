@@ -330,3 +330,10 @@ nav.navbar{visibility:hidden}
 /* 新导航高 68px：文章页正文顶部留白补足，面包屑不被导航盖住（2026-12-12） */
 nav.navbar + .page-body,.hp-nav + .hp-drawer + .page-body{padding-top:96px}
 @media (max-width:768px){nav.navbar + .page-body,.hp-nav + .hp-drawer + .page-body{padding-top:88px}}
+
+/* 全站数据表格强样式（2026-12-29 用户定版：金色粗边框、每格格线、表头深金底金字） */
+table.data-table, table.data-tbl { width:100% !important; border-collapse:collapse !important; margin:14px 0 20px !important; font-size:0.95rem !important; line-height:1.6 !important; border:1px solid rgba(201,162,39,0.65) !important; }
+table.data-table th, table.data-tbl th { background:rgba(201,162,39,0.22) !important; color:#e8b923 !important; padding:14px 16px !important; text-align:left !important; border:1px solid rgba(201,162,39,0.65) !important; }
+table.data-table td, table.data-tbl td { padding:14px 16px !important; border:1px solid rgba(201,162,39,0.45) !important; color:rgba(255,255,255,0.92) !important; vertical-align:top !important; }
+table.data-table tr:nth-child(even) td, table.data-tbl tr:nth-child(even) td { background:rgba(255,255,255,0.02) !important; }
+@media (max-width:640px){ table.data-table, table.data-tbl { font-size:0.88rem !important; } table.data-table th, table.data-table td, table.data-tbl th, table.data-tbl td { padding:11px 12px !important; } }
