@@ -24,7 +24,7 @@
   <meta name="twitter:title" content="残旧的地图全收集 · 31张天空坐标与地底宝藏攻略 · 王国之泪">
   <meta name="twitter:description" content="王国之泪残旧的地图全收集：全 31 张残旧的地图天空坐标，含天空交互地图与收集进度追踪。">
   <link rel="canonical" href="https://uppersteps.com/old-maps">
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
   <link rel="icon" type="image/png" href="/images/characters/图标.png">
   <link rel="apple-touch-icon" href="/images/characters/图标.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -203,7 +203,7 @@
   <section class="oldmap-table-wrap">
     <h3>📍 残旧的地图分布地点列表（共 31 张）</h3>
     <div class="oldmap-table-scroll">
-      <table class="oldmap-table">
+      <table class="data-table oldmap-table">
         <thead>
           <tr><th>#</th><th>对应宝藏</th><th>天空坐标 (X, Y, Z)</th><th>已收集</th><th>地图定位</th></tr>
         </thead>
@@ -575,7 +575,7 @@
       '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="UTF-8"></head><body>' +
       '<h2>王国之泪 · 残旧的地图已收集汇总表</h2>' +
       '<p>导出时间：' + dateStr + '　已收集：' + doneItems.length + ' / ' + TOTAL + ' 张</p>' +
-      '<table border="1"><tr><th>编号</th><th>残旧的地图（对应宝藏）</th><th>X</th><th>Y</th><th>Z</th><th>图层</th><th>状态</th></tr>' +
+      '<table class="data-table" border="1"><tr><th>编号</th><th>残旧的地图（对应宝藏）</th><th>X</th><th>Y</th><th>Z</th><th>图层</th><th>状态</th></tr>' +
       rowsHtml + '</table>' +
       '<p>坐标为天空层游戏内坐标（X, Y, Z）。未勾选的 ' + (TOTAL - doneItems.length) + ' 张未包含在本表内。</p>' +
       '</body></html>';
