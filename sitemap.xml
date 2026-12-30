@@ -17,28 +17,28 @@
   <!-- 核心攻略页面 - 高优先级 -->
   <url>
     <loc>https://uppersteps.com/main-quest</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/shrines</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/weapons</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/cooking</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -46,41 +46,41 @@
   <!-- 重要攻略页面 - 中高优先级 -->
   <url>
     <loc>https://uppersteps.com/side-quest</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/quest-order</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/clothes</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/shrine-unlock</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/roots</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/boss</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -95,142 +95,142 @@
   
   <url>
     <loc>https://uppersteps.com/harry-weapons</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/harry-cooking</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/harry-armor</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/harry-shrine-usazum</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/harry-master-sword</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/harry-hover-bike</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/harry-battery-fairy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/shrine-checklist</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/beginner-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/korok-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/depths-guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/fairy-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/dragon-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lynel-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/rupee-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/horse-guide</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/sage-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/cooking-mechanics</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/castle-guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/compendium-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/zonai-builds</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/blood-moon-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/fuse-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -241,21 +241,21 @@
   <!-- 收集物品页面 -->
   <url>
     <loc>https://uppersteps.com/sage-will</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/old-maps</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/mauyu-lost</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -263,35 +263,35 @@
   <!-- Boss 详情页面 -->
   <url>
     <loc>https://uppersteps.com/boss-ganondorf</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/boss-phantom-ganon</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/boss-lynel</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/boss-lynel-blue</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/boss-lynel-white</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -305,79 +305,79 @@
   
   <url>
     <loc>https://uppersteps.com/boss-flux-construct-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-stone-talus-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-molduga-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-frox-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-colgera-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-moragia-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-marbled-gohma-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-sludge-like-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-mucktorok-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-queen-gibdo-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-seized-construct-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-phantom-ganon-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-ganondorf-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -395,19 +395,19 @@
   </url>
   <url>
     <loc>https://uppersteps.com/boss-gleeok-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-gloom-spawn-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/boss-kohga-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -415,7 +415,7 @@
   <!-- 工具与互动页面 -->
   <url>
     <loc>https://uppersteps.com/faq</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -436,202 +436,202 @@
   </url>
   <url>
     <loc>https://uppersteps.com/contact</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   
   <url>
     <loc>https://uppersteps.com/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/terms</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
 
   <url>
     <loc>https://uppersteps.com/blessing-light-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/tower-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://uppersteps.com/bow-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/cave-guide</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/shield-guide</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/sky-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/amiibo-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/gloom-guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/dragon-tears-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/environment-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/abilities-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/diamond-ore-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/yiga-clan-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/zonai-charge-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/wind-temple-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/water-temple-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/fire-temple-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lightning-temple-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/paraglider-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/golden-horse-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/star-fragment-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/flurry-rush-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lost-woods-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/stealth-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/ancient-hero-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/koltin-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/molduga-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/gleeok-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/flux-construct-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/tarrey-town-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -643,7 +643,7 @@
   </url>
   <url>
     <loc>https://uppersteps.com/zora-armor-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -655,13 +655,13 @@
   </url>
   <url>
     <loc>https://uppersteps.com/fishing-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/glide-armor-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -679,19 +679,19 @@
   </url>
   <url>
     <loc>https://uppersteps.com/zonai-dispenser-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/zonaite-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/froggy-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -703,19 +703,19 @@
   </url>
   <url>
     <loc>https://uppersteps.com/radiant-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/snowquill-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/desert-voe-set-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -727,13 +727,13 @@
   </url>
   <url>
     <loc>https://uppersteps.com/miner-set-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hylian-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -745,31 +745,31 @@
   </url>
   <url>
     <loc>https://uppersteps.com/royal-guard-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/wild-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/soldier-set-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/charged-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/frox-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -777,878 +777,878 @@
   <!-- 主线任务 23 篇 -->
   <url>
     <loc>https://uppersteps.com/main-quest-01-the-closed-door</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-02-watch-fortress</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-03-four-regional-phenomena</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-04-camera-work-in-the-depths</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-05-tulin-of-rito-village</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-06-sleeping-in-the-depths-temple</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-07-the-sludge-covered-statue</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-08-the-broken-slate</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-09-restoring-the-zora-armor</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-10-the-clue-to-the-sky</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-11-sidon-of-the-zora</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-12-yunobo-of-goron-city</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-13-riju-of-gerudo-town</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-14-crisis-at-hyrule-castle</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-15-find-the-fifth-sage</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-16-secret-of-the-ring-ruins</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-17-guidance-from-ages-past</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-18-trail-of-the-master-sword</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-19-impa-and-the-geoglyphs</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-20-the-dragons-tears</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-21-recovering-the-heros-sword</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-22-destroy-ganondorf</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/main-quest-23-find-princess-zelda</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <!-- 情节挑战 60 篇 -->
   <url>
     <loc>https://uppersteps.com/side-quest-01-hateno-village-research-lab</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-02-fill-out-the-compendium</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-03-presenting-the-travel-medallion</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-04-presenting-the-heros-path-mode</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-05-presenting-sensor-plus</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-06-mattisons-independence</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-07-a-letter-to-koyin</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-08-a-new-signature-food</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-09-reedes-secret</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-10-ceces-secret</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-11-team-cece-or-team-reede</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-12-hateno-village-mayoral-election</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-13-ruffian-infested-village</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-14-lurelin-village-restoration</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-15-potential-princess-sightings</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-16-the-beckoning-woman</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-17-gourmets-gone-missing</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-18-the-beast-and-the-princess</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-19-zeldas-golden-horse</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-20-white-goats-gone-missing</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-21-for-our-princess</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-22-the-all-clucking-cucco</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-23-the-missing-farm-tools</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-24-princess-zelda-kidnapped</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-25-an-eerie-voice</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-26-the-blocked-well</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-27-the-flute-players-plan</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-28-honey-bee-mine</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-29-the-hornists-dramatic-escape</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-30-serenade-to-a-great-fairy</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-31-serenade-to-kaysa</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-32-serenade-to-cotera</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-33-serenade-to-mija</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-34-bring-peace-to-hyrule-field</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-35-bring-peace-to-hateno</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-36-bring-peace-to-eldin</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-37-bring-peace-to-akkala</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-38-bring-peace-to-faron</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-39-bring-peace-to-hebra</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-40-hestus-concerns</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-41-the-hunt-for-bubbul-gems</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-42-the-search-for-koltin</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-43-a-monstrous-collection-i</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-44-a-monstrous-collection-ii</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-45-a-monstrous-collection-iii</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-46-a-monstrous-collection-iv</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-47-a-monstrous-collection-v</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-48-investigate-the-thyphlo-ruins</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-49-the-owl-protected-by-dragons</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-50-the-corridor-between-two-dragons</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-51-the-six-dragons</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-52-the-long-dragon</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-53-legend-of-the-great-sky-island</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-54-messages-from-an-ancient-era</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-55-a-deal-with-the-statue</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-56-finding-the-voice-owner</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-57-a-call-from-the-depths</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-58-infiltrating-the-yiga-clan</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-59-the-yiga-clan-exam</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/side-quest-60-master-kohga-of-the-yiga-clan</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/addison-signs-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/cherry-blossom-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/kakariko-village-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/rito-village-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hateno-village-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/gerudo-town-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/zora-domain-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lookout-landing-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/great-sky-island-guide</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/korok-mask-guide</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/bargainer-statue-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lurelin-village-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/stable-guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/lomei-labyrinth-guide</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/wells-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/depths-coliseum-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/giant-horse-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/eventide-island-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/horse-god-guide</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hinox-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hestu-guide</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/queen-gibdo-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/yiga-set-guide</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hero-time-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/silver-monster-guide</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/majoras-mask-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/pristine-weapons-guide</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/v1-missile-builds-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hidden-details-guide</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/mini-challenges-guide</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/playstyles-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/dream-home-guide</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/gloom-hands-guide</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/mineru-early-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/best-bows-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/popular-zonai-builds-guide</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/final-boss-guide</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/enemy-scaling-guide</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/switch2-upgrade-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/proving-grounds-guide</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/speedrun-record-guide</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/recall-launch-guide</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/depths-boss-rematch-guide</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/schema-stones-guide</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/shrine-crystal-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/divine-beast-helms-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/hardest-shrines-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/botw-or-totk-first-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/goron-city-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/frostbite-set-guide</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/champion-weapons-remake-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/depths-dark-set-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/champions-leathers-guide</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/paraglider-fabric-guide</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/ancient-blade-guide</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/gerudo-jewelry-guide</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/weapon-traits-guide</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/rock-octorok-repair-guide</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/flamebreaker-set-guide</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/sand-snow-boots-guide</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/purah-pad-upgrades-guide</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/magic-rod-gems-guide</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://uppersteps.com/tingle-set-guide</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

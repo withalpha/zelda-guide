@@ -326,7 +326,7 @@ nav.navbar{visibility:hidden}
     }
 
 @media (max-width:1024px){.hp-nav .nav-menu{display:none}.hp-nav .hamburger{display:flex}}
-@media (max-width:768px){.hp-nav .navbar-inner{padding:0 18px}.hp-nav .lang-switch{display:none}}
+@media (max-width:768px){.hp-nav .navbar-inner{padding:0 12px;gap:8px}.hp-nav .lang-switch{display:inline-flex;flex-shrink:0}.hp-nav .lang-btn{font-size:11px;padding:4px 6px;white-space:nowrap}.hp-nav .nav-brand-text{font-size:15px;white-space:nowrap}}
 /* 新导航高 68px：文章页正文顶部留白补足，面包屑不被导航盖住（2026-12-12） */
 nav.navbar + .page-body,.hp-nav + .hp-drawer + .page-body{padding-top:96px}
 @media (max-width:768px){nav.navbar + .page-body,.hp-nav + .hp-drawer + .page-body{padding-top:88px}}
@@ -337,3 +337,13 @@ table.data-table th, table.data-tbl th { background:rgba(201,162,39,0.22) !impor
 table.data-table td, table.data-tbl td { padding:14px 16px !important; border:1px solid rgba(201,162,39,0.45) !important; color:rgba(255,255,255,0.92) !important; vertical-align:top !important; }
 table.data-table tr:nth-child(even) td, table.data-tbl tr:nth-child(even) td { background:rgba(255,255,255,0.02) !important; }
 @media (max-width:640px){ table.data-table, table.data-tbl { font-size:0.88rem !important; } table.data-table th, table.data-table td, table.data-tbl th, table.data-tbl td { padding:11px 12px !important; } }
+
+/* 语言下拉（2026-12-30 定版） */
+.hp-nav .lang-switch{position:relative;display:inline-flex;padding:0;background:none;border:none}
+.hp-nav .lang-toggle{font-size:12px;font-weight:600;padding:5px 10px;border:1px solid rgba(201,162,39,.65);border-radius:999px;background:linear-gradient(180deg,rgba(201,162,39,.16),rgba(201,162,39,.05));color:#f0d98c;white-space:nowrap;cursor:pointer}
+.hp-nav .lang-menu{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);background:#14181f;border:1px solid rgba(201,162,39,.55);border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.6);z-index:999}
+.hp-nav .lang-switch.open .lang-menu{display:block}
+.hp-nav .lang-menu .lang-btn{display:flex;justify-content:space-between;width:100%;text-align:left;font-size:12px;padding:8px 10px;color:#e8e2d4;background:none;border:none;border-radius:0;white-space:nowrap;cursor:pointer}
+.hp-nav .lang-menu .lang-btn.active{background:rgba(201,162,39,.14);color:#f0d98c;font-weight:700}
+.hp-nav .lang-menu .lang-btn.active::after{content:'✓'}
+@media (max-width:768px){.hp-nav .lang-switch{display:inline-flex}.hp-nav .lang-toggle{font-size:12px;padding:5px 10px}}
