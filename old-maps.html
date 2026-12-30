@@ -195,7 +195,6 @@
   <section id="oldmap-map-section">
     <div id="oldmap-map-header">
       <h3>🗺️ 天空交互地图 · 残旧的地图（31 张）</h3>
-      <span>鼠标位置：<span id="oldmap-cursor-coord">X: —　Y: —</span></span>
     </div>
     <div id="oldmap-map"></div>
   </section>
@@ -599,9 +598,6 @@
     oldmap.fitBounds(mapBounds);
     var CDN = 'https://cdn.jsdelivr.net/gh/vguzman812/totk-coordinates-map@main/images/';
     L.imageOverlay(CDN + 'sky.jpg', mapBounds, { attribution: '© Nintendo · Map: vguzman812 (MIT)' }).addTo(oldmap);
-    oldmap.on('mousemove', function(e){
-      document.getElementById('oldmap-cursor-coord').textContent = 'X: ' + Math.round(e.latlng.lng) + '　Y: ' + Math.round(e.latlng.lat);
-    });
     oldmap.on('popupopen', function(e){
       var el = e.popup.getElement();
       if (!el) return;
