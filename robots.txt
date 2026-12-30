@@ -1,4 +1,4 @@
-﻿# 王国之泪攻略站 - Robots.txt
+# 王国之泪攻略站 - Robots.txt
 # https://uppersteps.com/robots.txt
 
 User-agent: *
