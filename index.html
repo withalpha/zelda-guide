@@ -1363,11 +1363,22 @@
       .picks-sub-grid {
         grid-template-columns: 1fr;
       }
-      .lang-switch {
-        display: none;
-      }
+      .lang-switch { display: inline-flex; flex-shrink: 0; }
+      .lang-btn { font-size: 11px; padding: 4px 6px; white-space: nowrap; }
+      .navbar-inner { padding: 0 12px; gap: 8px; }
+      .nav-actions { gap: 8px; }
+      .nav-brand { gap: 7px; }
+      .nav-brand-text { font-size: 15px; white-space: nowrap; }
     }
-  </style>
+  
+    .lang-switch{position:relative;padding:0;background:none;border:none}
+    .lang-toggle{font-size:12px;font-weight:600;padding:5px 10px;border:1px solid rgba(201,162,39,.65);border-radius:999px;background:linear-gradient(180deg,rgba(201,162,39,.16),rgba(201,162,39,.05));color:#f0d98c;white-space:nowrap;cursor:pointer}
+    .lang-menu{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);background:#14181f;border:1px solid rgba(201,162,39,.55);border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.6);z-index:999}
+    .lang-switch.open .lang-menu{display:block}
+    .lang-menu .lang-btn{display:flex;justify-content:space-between;width:100%;text-align:left;font-size:12px;padding:8px 10px;color:#e8e2d4;background:none;border:none;border-radius:0;white-space:nowrap;cursor:pointer}
+    .lang-menu .lang-btn.active{background:rgba(201,162,39,.14);color:#f0d98c;font-weight:700}
+    .lang-menu .lang-btn.active::after{content:'✓'}
+</style>
 <style>
 /* 2026-12-12 用户验收调整：手机大图焦点右移露出林克；大家最爱看改 6 篇带封面 */
 @media (max-width: 768px) {
@@ -1500,9 +1511,12 @@
           </svg>
         </button>
 
-        <div class="lang-switch" role="group" aria-label="语言切换">
-          <button class="lang-btn active" data-lang="zh-CN">简体中文</button>
-          <button class="lang-btn" data-lang="zh-TW">繁體中文</button>
+        <div class="lang-switch" data-no-i18n>
+          <button class="lang-toggle" type="button">简体中文 ▾</button>
+          <div class="lang-menu">
+            <button class="lang-btn active" data-lang="zh-CN" type="button">简体中文</button>
+            <button class="lang-btn" data-lang="zh-TW" type="button">繁體中文</button>
+          </div>
         </div>
 
         <button class="hamburger" id="hamburger" aria-label="打开菜单">
@@ -2273,7 +2287,7 @@ function twLoad(cb) {
   if (twLoading) return;
   twLoading = true;
   var s = document.createElement('script');
-  s.src = '/i18n/tw-dicts.js';
+  s.src = '/i18n/tw-dicts.js?v=2';
   s.onload = function () { TW = window.__TW_DICTS || null; var q = twQueue; twQueue = []; q.forEach(function (f) { f(); }); };
   s.onerror = function () { twLoading = false; var q = twQueue; twQueue = []; q.forEach(function (f) { f(); }); };
   document.head.appendChild(s);
@@ -2378,6 +2392,8 @@ function setActive(l) {
   document.querySelectorAll('.lang-btn').forEach(function (b) {
     b.classList.toggle('active', b.dataset.lang === l);
   });
+  var tg = document.querySelector('.lang-toggle');
+  if (tg) tg.textContent = (l === 'zh-TW' ? '繁體中文' : '简体中文') + ' ▾';
 }
 function apply(l) {
   cur = l;
@@ -2393,7 +2409,19 @@ function apply(l) {
   }
 }
 document.querySelectorAll('.lang-btn').forEach(function (btn) {
-  btn.addEventListener('click', function () { apply(btn.dataset.lang); });
+  btn.addEventListener('click', function () {
+    apply(btn.dataset.lang);
+    var sw = btn.closest('.lang-switch'); if (sw) sw.classList.remove('open');
+  });
+});
+var _tg = document.querySelector('.lang-toggle');
+if (_tg) _tg.addEventListener('click', function (e) {
+  e.stopPropagation();
+  _tg.closest('.lang-switch').classList.toggle('open');
+});
+document.addEventListener('click', function () {
+  var sw = document.querySelector('.lang-switch.open');
+  if (sw) sw.classList.remove('open');
 });
 window.__homeLang = {
   refresh: function (root) { if (cur === 'zh-TW') twLoad(function () { convertRoot(root); rewriteLinks(cur); }); }
