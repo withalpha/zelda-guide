@@ -2081,30 +2081,57 @@
       const searchResults = document.getElementById('searchResults');
       const searchForm = document.getElementById('heroSearchForm');
 
-      function performSearch(query) {
+      let SEARCH_INDEX = null;
+      const SEARCH_PINS = {
+        '坐标': ['mauyu-lost','roots','shrines','old-maps','sage-will'],
+        '马克兔': ['harry-hover-bike'],
+        '地底': ['roots','boss','mauyu-lost'],
+        '白银莱尼尔': ['boss-lynel-silver','boss-lynel-guide','boss'],
+        '莱尼尔': ['boss-lynel-guide','boss-lynel-silver'],
+        '神庙': ['shrines','shrine-unlock','shrine-checklist'],
+        '武器': ['weapons','harry-weapons'],
+        '料理': ['cooking','harry-cooking'],
+        '瘴气': ['roots','boss-ganondorf-guide'],
+        '大师之剑': ['harry-master-sword'],
+        '套装': ['clothes','harry-armor'],
+        '电池': ['harry-battery-fairy']
+      };
+      function loadSearchIndex() {
+        if (!SEARCH_INDEX) {
+          SEARCH_INDEX = fetch('search-index.json').then(r => r.json()).catch(() => GUIDE_DATABASE);
+        }
+        return SEARCH_INDEX;
+      }
+      if (searchInput) searchInput.addEventListener('focus', loadSearchIndex, { once: true });
+      async function performSearch(query) {
         if (!searchResults) return;
         const q = query.trim().toLowerCase();
-        if (!q) {
-          searchResults.classList.remove('open');
-          return;
-        }
-        const matches = GUIDE_DATABASE.filter(item =>
-          item.title.toLowerCase().includes(q) ||
-          item.desc.toLowerCase().includes(q) ||
-          item.tag.toLowerCase().includes(q) ||
-          item.keywords.toLowerCase().includes(q)
-        );
-
+        if (!q) { searchResults.classList.remove('open'); return; }
+        const index = await loadSearchIndex();
+        if (searchInput && searchInput.value.trim().toLowerCase() !== q) return;
+        const pins = SEARCH_PINS[q] || [];
+        const scored = index.map(item => {
+          const title = (item.title||'').toLowerCase(), desc = (item.desc||'').toLowerCase(),
+                kw = (item.keywords||item.tag||'').toLowerCase();
+          let score = 0;
+          if (title.includes(q)) score += 100;
+          if (kw.includes(q)) score += 60;
+          if (desc.includes(q)) score += 30;
+          const pin = pins.indexOf(item.url);
+          if (pin >= 0) score += 1000 - pin * 10;
+          return { item, score };
+        }).filter(x => x.score > 0).sort((a,b) => b.score - a.score);
+        const matches = scored.slice(0, 8).map(x => x.item);
         if (matches.length === 0) {
-          searchResults.innerHTML = `<div class="search-empty">未找到包含「${query}」的攻略，试试搜：瘴气、白银莱尼尔、乌萨诸马、坐标</div>`;
+          searchResults.innerHTML = `<div class="search-empty">未找到包含「${query}」的攻略，试试搜：瘴气、白银莱尼尔、神庙、坐标</div>`;
         } else {
-          searchResults.innerHTML = matches.slice(0, 5).map(m => `
+          searchResults.innerHTML = matches.map(m => `
             <a href="${m.url}" class="search-result-item">
               <div>
                 <div class="sr-title">${m.title}</div>
-                <div class="sr-desc">${m.desc.slice(0, 54)}...</div>
+                <div class="sr-desc">${(m.desc||'').slice(0, 54)}...</div>
               </div>
-              <span class="sr-tag">${m.tag}</span>
+              <span class="sr-tag">${m.tag || '攻略'}</span>
             </a>
           `).join('');
         }
