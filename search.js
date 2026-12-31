@@ -28,8 +28,7 @@
     '红鬃人马': '红鬃莱尼尔', '银人马': '白银莱尼尔', '人马': '莱尼尔',
     '乌萨祖姆': '乌萨诸马', '塔列镇': '一始村', '格鲁多': '格鲁德',
     '佐拉': '卓拉', '太阳花': '向阳草', '佐纳乌': '左纳乌',
-    '克洛格': '呀哈哈', 'korok': '呀哈哈', '莫尔德拉吉克': '巨霸迦马',
-    'molduga': '巨霸迦马', '三头龙': '古栗欧克', 'gleeok': '古栗欧克',
+    '克洛格': '呀哈哈', 'korok': '呀哈哈', 'molduga': '莫尔德拉吉克', '大仙女': '大妖精', '克洛格': '呀哈哈', '三头龙': '古栗欧克', 'gleeok': '古栗欧克',
     '吉波多': '吉波得', 'gibdo': '吉波得', 'aerocuda': '卡库达',
     '图林': '丘栗', '尤诺波': '阿沅', 'master sword': '大师之剑',
     '树根': '破魔树根', 'lightroot': '破魔树根', '祠': '神庙',
@@ -58,8 +57,8 @@
   /* 单个 token 在一页上的最佳匹配档位分 */
   function tokenScore(page, tok, canon) {
     var title = normalize(page.title || '');
-    var summary = normalize(page.summary || '');
-    var kws = (page.keywords || []).map(normalize);
+    var summary = normalize(page.summary || page.desc || '');
+    var kws = (Array.isArray(page.keywords) ? page.keywords : String(page.keywords||'').split(/[,，\s]+/)).map(normalize);
     var aliases = (page.aliases || []).map(normalize);
     var i, k;
     if (title && title.indexOf(tok) !== -1) return 100;
@@ -99,7 +98,10 @@
       }
       results.push({ page: p, score: score + coordBonus, coords: (p.coords || []).length });
     }
-    results.sort(function (a, b) {
+    var PINS={'坐标':['mauyu-lost','roots','shrines','old-maps','sage-will'],'马克兔':['harry-hover-bike'],'地底':['roots','boss','mauyu-lost'],'白银莱尼尔':['boss-lynel-silver','boss-lynel-guide','boss'],'莱尼尔':['boss-lynel-guide','boss-lynel-silver'],'神庙':['shrines','shrine-unlock','shrine-checklist'],'武器':['weapons','harry-weapons'],'料理':['cooking','harry-cooking'],'套装':['clothes','harry-armor'],'魔犹伊':['mauyu-lost','cave-guide'],'克洛格':['korok-guide','hestu-guide'],'呀哈哈':['korok-guide'],'马':['horse-guide','golden-horse-guide'],'采矿':['miner-set-guide','old-maps'],'樱花树':['cherry-blossom-guide','cave-guide'],'井':['wells-guide'],'竞技场':['depths-coliseum-guide'],'大仙女':['fairy-guide'],'大妖精':['fairy-guide'],'寻找柯尔天':['side-quest-42-the-search-for-koltin','koltin-guide'],'初始之剑':['old-maps'],'海风盾':['old-maps'],'米多娜':['old-maps'],'罗维奥':['old-maps'],'藏特':['old-maps'],'希克':['old-maps'],'boss':['boss'],'加侬多夫':['boss-ganondorf-guide','boss-ganondorf'],'温泉':['hot-springs-guide']};
+      var pinList=PINS[q]||[];
+      pinList.forEach(function(u,pi){var found=null;results.forEach(function(r){if(r.page.url===u)found=r;});if(found){found.score+=10000-pi*100;}else{for(var j=0;j<pages.length;j++){if(pages[j].url===u){results.push({page:pages[j],score:10000-pi*100,coords:0});break;}}}});
+results.sort(function (a, b) {
       if (b.score !== a.score) return b.score - a.score;
       if (b.coords !== a.coords) return b.coords - a.coords;
       var ta = TYPE_ORDER[a.page.type] == null ? 9 : TYPE_ORDER[a.page.type];
@@ -159,7 +161,7 @@
           if (!r.ok) throw new Error('index http ' + r.status);
           return r.json();
         })
-        .then(function (d) { return d.pages || []; })
+        .then(function (d) { return Array.isArray(d) ? d : (d.pages || []); })
         .catch(function (e) { indexPromise = null; throw e; });
     }
     return indexPromise;

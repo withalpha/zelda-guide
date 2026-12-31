@@ -2094,11 +2094,11 @@
         '瘴气': ['roots','boss-ganondorf-guide'],
         '大师之剑': ['harry-master-sword'],
         '套装': ['clothes','harry-armor'],
-        '电池': ['harry-battery-fairy']
+        '电池': ['harry-battery-fairy'],'魔犹伊':['mauyu-lost','cave-guide'],'克洛格':['korok-guide','hestu-guide'],'呀哈哈':['korok-guide'],'马':['horse-guide','golden-horse-guide'],'采矿':['miner-set-guide','old-maps'],'樱花树':['cherry-blossom-guide','cave-guide'],'井':['wells-guide'],'竞技场':['depths-coliseum-guide'],'大仙女':['fairy-guide'],'大妖精':['fairy-guide'],'寻找柯尔天':['side-quest-42-the-search-for-koltin','koltin-guide'],'初始之剑':['old-maps'],'海风盾':['old-maps'],'米多娜':['old-maps'],'罗维奥':['old-maps'],'藏特':['old-maps'],'希克':['old-maps'],'boss':['boss'],'Boss':['boss'],'加侬多夫':['boss-ganondorf-guide','boss-ganondorf'],'温泉':['hot-springs-guide'],'人马':['boss-lynel-guide'],'白银人马':['boss-lynel-silver']
       };
       function loadSearchIndex() {
         if (!SEARCH_INDEX) {
-          SEARCH_INDEX = fetch('search-index.json').then(r => r.json()).catch(() => GUIDE_DATABASE);
+          SEARCH_INDEX = fetch('search-index.json').then(r => r.json()).catch(() => []);
         }
         return SEARCH_INDEX;
       }
@@ -2118,7 +2118,7 @@
           if (kw.includes(q)) score += 60;
           if (desc.includes(q)) score += 30;
           const pin = pins.indexOf(item.url);
-          if (pin >= 0) score += 1000 - pin * 10;
+          if (pin >= 0) score += 10000 - pin * 100;
           return { item, score };
         }).filter(x => x.score > 0).sort((a,b) => b.score - a.score);
         const matches = scored.slice(0, 8).map(x => x.item);
