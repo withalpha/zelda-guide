@@ -5,7 +5,7 @@
   <!-- 首页 - 最高优先级 -->
   <url>
     <loc>https://uppersteps.com/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -88,7 +88,7 @@
   <!-- 专项攻略页面 -->
   <url>
     <loc>https://uppersteps.com/harry-tips</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -422,7 +422,7 @@
   
   <url>
     <loc>https://uppersteps.com/sitemap-page</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -430,7 +430,7 @@
   <!-- 其他页面 -->
   <url>
     <loc>https://uppersteps.com/about</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1690,7 +1690,19 @@
   </url>
   <url>
     <loc>https://uppersteps.com/hateno-garden-guide</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppersteps.com/rocket-shield-guide</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://uppersteps.com/dye-shop-guide</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
